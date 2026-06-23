@@ -1,3 +1,4 @@
+#sets up a flask server, listens for data, plots, saves to csv. Vibe coded, so there's plenty I'm unsure of
 from flask import Flask, request
 import matplotlib.pyplot as plt
 import time
