@@ -1,3 +1,6 @@
+//runs on ESP32S NodeMCU- highly vibecoded
+//reads a DHT22, prints data out serial port, sends data to a flask server, the one in this repository
+
 #include <WiFi.h>
 #include <HTTPClient.h>
 #include "DHT.h"
