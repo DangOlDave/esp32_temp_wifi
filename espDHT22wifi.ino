@@ -6,8 +6,8 @@
 #include "DHT.h"
 
 // ===== USER CONFIG =====
-#define WIFI_SSID     "Kinetic_809253"
-#define WIFI_PASSWORD "z28sr4b4cq"
+#define WIFI_SSID     "xxxxx"
+#define WIFI_PASSWORD "zxxxx"
 
 // Python server IP (same LAN as ESP32)
 #define SERVER_URL "http://192.168.254.113:5000/data"
